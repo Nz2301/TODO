@@ -102,3 +102,11 @@ const endPadding16 = EdgeInsetsDirectional.only(end: 16.0);
 const endPadding24 = EdgeInsetsDirectional.only(end: 24.0);
 const endPadding32 = EdgeInsetsDirectional.only(end: 32.0);
 const endPadding48 = EdgeInsetsDirectional.only(end: 48.0);
+
+const allRadius4 = BorderRadius.all(Radius.circular(4));
+const allRadius10 = BorderRadius.all(Radius.circular(10));
+const allRadius12 = BorderRadius.all(Radius.circular(12));
+const allRadius16 = BorderRadius.all(Radius.circular(16));
+
+const Color primaryColor = Color(0xFF1A83FF);
+const Color dangerColor = Color(0xFFFF0090);

@@ -1,14 +1,18 @@
 import 'package:flutter/material.dart';
+import 'package:hive_flutter/hive_flutter.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:todolist/app/app.dart';
+import 'package:todolist/models/models.dart';
 
-void main() {
-  runApp(const App());
-}
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
 
-class App extends StatelessWidget {
-  const App({super.key});
+  await Hive.initFlutter();
+  Hive.registerAdapter(ToDoAdapter());
+  await Hive.openBox<ToDo>('todo');
 
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp();
-  }
+  final prefs = await SharedPreferences.getInstance();
+  final savedLocale = prefs.getString('locale');
+
+  runApp(App(initialLocale: savedLocale != null ? Locale(savedLocale) : null));
 }

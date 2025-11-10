@@ -1,16 +1,13 @@
-# todolist
+# ToDo list
 
-A new Flutter project.
+В этом проекте я использовал **BLoC** для управления состоянием — так UI и логика не смешиваются, и код становится намного проще поддерживать.
 
-## Getting Started
+Для хранения данных выбрал **Hive** — это быстрая и лёгкая локальная база, которая отлично работает даже без интернета.
 
-This project is a starting point for a Flutter application.
+Чтобы не тратить время на однотипный код, подключил **Freezed:** он сам генерирует неизменяемые классы, copyWith и union-типы.
 
-A few resources to get you started if this is your first Flutter project:
+Добавил **локализацию**, чтобы приложение можно было легко использовать на разных языках.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+И ещё использовал **Equatable** — он помогает проще и надёжнее сравнивать состояния BLoC без лишнего кода.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### В целом, проект получился аккуратным, масштабируемым и готовым к использованию на нескольких языках.

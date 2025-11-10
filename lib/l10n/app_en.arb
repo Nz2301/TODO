@@ -1,0 +1,16 @@
+{
+    "@@locale": "en",
+    "todo_list": "To do list",
+    "all": "All",
+    "done": "Done",
+    "not_done": "Not done",
+    "add_tasks": "Add tasks",
+    "please_enter_task": "Please enter task",
+    "please_enter_task_info": "Please enter a task to manage your day efficiently.",
+    "yes": "Yes",
+    "no": "No",
+    "enter": "Enter",
+    "change": "Change",
+    "please_change_title": "Please change title",
+    "do_want_remove": "Do you want to remove?"
+}
